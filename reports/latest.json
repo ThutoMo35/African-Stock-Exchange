@@ -1,7 +1,7 @@
 {
-  "run_date": "2026-12-05",
-  "run_started_utc": "2026-12-05T11:28:10.595847+00:00",
-  "run_finished_utc": "2026-12-05T11:28:38.196145+00:00",
+  "run_date": "2026-12-06",
+  "run_started_utc": "2026-12-06T11:19:26.800210+00:00",
+  "run_finished_utc": "2026-12-06T11:19:50.196489+00:00",
   "n_targets": 7,
   "n_succeeded": 7,
   "n_failed": 0,
@@ -12,25 +12,25 @@
       "n_train": 560,
       "n_test": 140,
       "meta_weights": {
-        "gradient_boost": 8.44824442248099,
-        "lstm": 0.01171511024831259,
-        "transformer": 0.013387480733411825,
-        "stat_arb": 0.04248892095089769
+        "gradient_boost": 8.482457787941446,
+        "lstm": 0.004085850909872008,
+        "transformer": 0.009416256063661206,
+        "stat_arb": 0.026127263553706977
       },
       "strategy_metrics": {
-        "sharpe_ratio": 1.36,
-        "cagr": 27.52,
-        "max_drawdown_pct": -12.38,
-        "total_return_pct": 14.46
+        "sharpe_ratio": 0.452,
+        "cagr": 7.84,
+        "max_drawdown_pct": -26.95,
+        "total_return_pct": 4.28
       },
       "buy_hold_metrics": {
-        "sharpe_ratio": 0.971,
-        "cagr": 27.78,
-        "max_drawdown_pct": -14.67,
-        "total_return_pct": 14.59
+        "sharpe_ratio": 0.303,
+        "cagr": 1.85,
+        "max_drawdown_pct": -28.68,
+        "total_return_pct": 1.02
       },
-      "avg_exposure": 0.32857142857142857,
-      "num_trades": 48,
+      "avg_exposure": 0.5642857142857143,
+      "num_trades": 54,
       "status": "ok"
     },
     {
@@ -39,25 +39,25 @@
       "n_train": 560,
       "n_test": 140,
       "meta_weights": {
-        "gradient_boost": 8.452762513405986,
-        "lstm": 0.008691430572578308,
-        "transformer": 0.009470291028766842,
-        "stat_arb": -0.009750575536397113
+        "gradient_boost": 8.498939092804001,
+        "lstm": -0.0069808289320919,
+        "transformer": -0.0038557374130217146,
+        "stat_arb": -0.002117373845604156
       },
       "strategy_metrics": {
-        "sharpe_ratio": -2.062,
-        "cagr": -37.52,
-        "max_drawdown_pct": -29.82,
-        "total_return_pct": -23.0
+        "sharpe_ratio": -1.041,
+        "cagr": -30.82,
+        "max_drawdown_pct": -31.4,
+        "total_return_pct": -18.51
       },
       "buy_hold_metrics": {
-        "sharpe_ratio": -2.082,
-        "cagr": -53.26,
-        "max_drawdown_pct": -38.92,
-        "total_return_pct": -34.46
+        "sharpe_ratio": -0.468,
+        "cagr": -22.64,
+        "max_drawdown_pct": -36.47,
+        "total_return_pct": -13.29
       },
-      "avg_exposure": 0.7,
-      "num_trades": 47,
+      "avg_exposure": 0.5142857142857142,
+      "num_trades": 61,
       "status": "ok"
     },
     {
@@ -66,25 +66,25 @@
       "n_train": 560,
       "n_test": 140,
       "meta_weights": {
-        "gradient_boost": 8.353445244542485,
-        "lstm": 0.0013773010162551847,
-        "transformer": 0.028982285139136466,
-        "stat_arb": -0.006950910454745496
+        "gradient_boost": 8.484379888279811,
+        "lstm": 0.019393188289352166,
+        "transformer": 0.011708722108228188,
+        "stat_arb": 0.020996352622930876
       },
       "strategy_metrics": {
-        "sharpe_ratio": 1.663,
-        "cagr": 38.25,
-        "max_drawdown_pct": -6.7,
-        "total_return_pct": 19.72
+        "sharpe_ratio": 2.401,
+        "cagr": 92.88,
+        "max_drawdown_pct": -9.25,
+        "total_return_pct": 44.05
       },
       "buy_hold_metrics": {
-        "sharpe_ratio": 1.55,
-        "cagr": 47.44,
-        "max_drawdown_pct": -12.29,
-        "total_return_pct": 24.07
+        "sharpe_ratio": 1.982,
+        "cagr": 96.55,
+        "max_drawdown_pct": -15.83,
+        "total_return_pct": 45.56
       },
-      "avg_exposure": 0.4785714285714286,
-      "num_trades": 57,
+      "avg_exposure": 0.5571428571428572,
+      "num_trades": 47,
       "status": "ok"
     },
     {
@@ -93,25 +93,25 @@
       "n_train": 560,
       "n_test": 140,
       "meta_weights": {
-        "gradient_boost": 8.42264835190614,
-        "lstm": 0.006900212282446713,
-        "transformer": 0.000977815133904377,
-        "stat_arb": 0.028309007790829115
+        "gradient_boost": 8.508497456303765,
+        "lstm": 0.027443157908482046,
+        "transformer": 0.021103976626653947,
+        "stat_arb": -0.01311257807561643
       },
       "strategy_metrics": {
-        "sharpe_ratio": -0.467,
-        "cagr": -16.78,
-        "max_drawdown_pct": -40.1,
-        "total_return_pct": -9.7
+        "sharpe_ratio": -0.063,
+        "cagr": -2.53,
+        "max_drawdown_pct": -8.12,
+        "total_return_pct": -1.42
       },
       "buy_hold_metrics": {
-        "sharpe_ratio": -0.276,
-        "cagr": -26.11,
-        "max_drawdown_pct": -43.0,
-        "total_return_pct": -15.47
+        "sharpe_ratio": 0.485,
+        "cagr": 5.89,
+        "max_drawdown_pct": -16.89,
+        "total_return_pct": 3.23
       },
-      "avg_exposure": 0.6714285714285714,
-      "num_trades": 52,
+      "avg_exposure": 0.40714285714285714,
+      "num_trades": 49,
       "status": "ok"
     },
     {
@@ -120,25 +120,25 @@
       "n_train": 560,
       "n_test": 140,
       "meta_weights": {
-        "gradient_boost": 8.395548497271202,
-        "lstm": 0.011194405243801992,
-        "transformer": 0.03637428979913518,
-        "stat_arb": 0.01986741412871618
+        "gradient_boost": 8.495397285316715,
+        "lstm": 0.004269774155524108,
+        "transformer": 0.010864721091607812,
+        "stat_arb": 0.10146041923045004
       },
       "strategy_metrics": {
-        "sharpe_ratio": -2.009,
-        "cagr": -36.91,
-        "max_drawdown_pct": -26.66,
-        "total_return_pct": -22.58
+        "sharpe_ratio": -0.409,
+        "cagr": -14.32,
+        "max_drawdown_pct": -24.52,
+        "total_return_pct": -8.23
       },
       "buy_hold_metrics": {
-        "sharpe_ratio": 0.825,
-        "cagr": 30.56,
-        "max_drawdown_pct": -16.68,
-        "total_return_pct": 15.97
+        "sharpe_ratio": 0.515,
+        "cagr": 11.86,
+        "max_drawdown_pct": -31.1,
+        "total_return_pct": 6.43
       },
-      "avg_exposure": 0.5,
-      "num_trades": 35,
+      "avg_exposure": 0.4857142857142857,
+      "num_trades": 43,
       "status": "ok"
     },
     {
@@ -147,25 +147,25 @@
       "n_train": 560,
       "n_test": 140,
       "meta_weights": {
-        "gradient_boost": 8.484277898407846,
-        "lstm": 0.0025180750343569893,
-        "transformer": 0.002624847173469263,
-        "stat_arb": -0.033042125457307336
+        "gradient_boost": 8.510027608185926,
+        "lstm": 0.007311716667682403,
+        "transformer": 0.04524978408044907,
+        "stat_arb": 0.01341699128312085
       },
       "strategy_metrics": {
-        "sharpe_ratio": 0.431,
-        "cagr": 15.97,
-        "max_drawdown_pct": -18.87,
-        "total_return_pct": 8.58
+        "sharpe_ratio": 0.123,
+        "cagr": 6.3,
+        "max_drawdown_pct": -11.79,
+        "total_return_pct": 3.45
       },
       "buy_hold_metrics": {
-        "sharpe_ratio": 0.594,
-        "cagr": 25.05,
-        "max_drawdown_pct": -24.14,
-        "total_return_pct": 13.22
+        "sharpe_ratio": 0.311,
+        "cagr": 11.61,
+        "max_drawdown_pct": -24.35,
+        "total_return_pct": 6.29
       },
-      "avg_exposure": 0.4928571428571429,
-      "num_trades": 63,
+      "avg_exposure": 0.55,
+      "num_trades": 65,
       "status": "ok"
     },
     {
@@ -174,25 +174,25 @@
       "n_train": 560,
       "n_test": 140,
       "meta_weights": {
-        "gradient_boost": 8.431601011692841,
-        "lstm": -0.0024095349833739357,
-        "transformer": 0.010420955887509093,
-        "stat_arb": 0.026506071090348342
+        "gradient_boost": 8.529463158045807,
+        "lstm": 0.0004909672849490896,
+        "transformer": 0.011313368220008526,
+        "stat_arb": 0.04363183916270763
       },
       "strategy_metrics": {
-        "sharpe_ratio": 0.643,
-        "cagr": 7.39,
-        "max_drawdown_pct": -11.27,
-        "total_return_pct": 4.04
+        "sharpe_ratio": -1.387,
+        "cagr": -41.8,
+        "max_drawdown_pct": -43.39,
+        "total_return_pct": -25.97
       },
       "buy_hold_metrics": {
-        "sharpe_ratio": 0.664,
-        "cagr": 11.94,
-        "max_drawdown_pct": -14.63,
-        "total_return_pct": 6.47
+        "sharpe_ratio": -0.742,
+        "cagr": -36.76,
+        "max_drawdown_pct": -53.21,
+        "total_return_pct": -22.47
       },
-      "avg_exposure": 0.45714285714285713,
-      "num_trades": 57,
+      "avg_exposure": 0.5285714285714286,
+      "num_trades": 46,
       "status": "ok"
     }
   ],
@@ -205,12 +205,12 @@
         "passed": true
       },
       "avg_sharpe": {
-        "value": -0.063,
+        "value": 0.0109,
         "threshold": 0.2,
         "passed": false
       },
       "avg_max_drawdown_pct": {
-        "value": -20.8286,
+        "value": -22.2029,
         "threshold": -35.0,
         "passed": true
       }
