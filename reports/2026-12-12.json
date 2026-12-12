@@ -1,0 +1,225 @@
+{
+  "run_date": "2026-12-12",
+  "run_started_utc": "2026-12-12T17:41:02.624399+00:00",
+  "run_finished_utc": "2026-12-12T17:41:26.556287+00:00",
+  "n_targets": 7,
+  "n_succeeded": 7,
+  "n_failed": 0,
+  "results": [
+    {
+      "exchange": "JSE",
+      "ticker": "NPN",
+      "n_train": 560,
+      "n_test": 140,
+      "meta_weights": {
+        "gradient_boost": 8.478510476353087,
+        "lstm": 0.007160569618207051,
+        "transformer": 0.005965715430055892,
+        "stat_arb": -0.033611731401103594
+      },
+      "strategy_metrics": {
+        "sharpe_ratio": 1.962,
+        "cagr": 60.49,
+        "max_drawdown_pct": -11.74,
+        "total_return_pct": 30.06
+      },
+      "buy_hold_metrics": {
+        "sharpe_ratio": -0.627,
+        "cagr": -28.29,
+        "max_drawdown_pct": -31.22,
+        "total_return_pct": -16.87
+      },
+      "avg_exposure": 0.45714285714285713,
+      "num_trades": 59,
+      "status": "ok"
+    },
+    {
+      "exchange": "NGX",
+      "ticker": "DANGCEM",
+      "n_train": 560,
+      "n_test": 140,
+      "meta_weights": {
+        "gradient_boost": 8.442320393118333,
+        "lstm": 0.004692622591649877,
+        "transformer": 0.008553831877931083,
+        "stat_arb": -0.00029329553571192345
+      },
+      "strategy_metrics": {
+        "sharpe_ratio": -0.437,
+        "cagr": -17.25,
+        "max_drawdown_pct": -24.95,
+        "total_return_pct": -9.99
+      },
+      "buy_hold_metrics": {
+        "sharpe_ratio": 0.31,
+        "cagr": 5.26,
+        "max_drawdown_pct": -28.55,
+        "total_return_pct": 2.89
+      },
+      "avg_exposure": 0.45,
+      "num_trades": 38,
+      "status": "ok"
+    },
+    {
+      "exchange": "NSE_KE",
+      "ticker": "SCOM",
+      "n_train": 560,
+      "n_test": 140,
+      "meta_weights": {
+        "gradient_boost": 8.429783552181222,
+        "lstm": 0.016071858398513786,
+        "transformer": 0.015141796545937142,
+        "stat_arb": 0.004464140346929116
+      },
+      "strategy_metrics": {
+        "sharpe_ratio": -1.419,
+        "cagr": -42.61,
+        "max_drawdown_pct": -34.48,
+        "total_return_pct": -26.55
+      },
+      "buy_hold_metrics": {
+        "sharpe_ratio": -1.995,
+        "cagr": -61.56,
+        "max_drawdown_pct": -53.35,
+        "total_return_pct": -41.2
+      },
+      "avg_exposure": 0.6928571428571428,
+      "num_trades": 48,
+      "status": "ok"
+    },
+    {
+      "exchange": "EGX",
+      "ticker": "COMI",
+      "n_train": 560,
+      "n_test": 140,
+      "meta_weights": {
+        "gradient_boost": 8.30929328957742,
+        "lstm": -0.004868277159067487,
+        "transformer": -0.004983694947373917,
+        "stat_arb": 0.010661450247783236
+      },
+      "strategy_metrics": {
+        "sharpe_ratio": -0.664,
+        "cagr": -14.59,
+        "max_drawdown_pct": -19.39,
+        "total_return_pct": -8.39
+      },
+      "buy_hold_metrics": {
+        "sharpe_ratio": -0.005,
+        "cagr": -10.52,
+        "max_drawdown_pct": -25.66,
+        "total_return_pct": -5.99
+      },
+      "avg_exposure": 0.5714285714285714,
+      "num_trades": 58,
+      "status": "ok"
+    },
+    {
+      "exchange": "GSE",
+      "ticker": "MTNGH",
+      "n_train": 560,
+      "n_test": 140,
+      "meta_weights": {
+        "gradient_boost": 8.433372336815646,
+        "lstm": 0.0484886038147126,
+        "transformer": 0.02022699976091236,
+        "stat_arb": -0.0027617352395395544
+      },
+      "strategy_metrics": {
+        "sharpe_ratio": 0.493,
+        "cagr": 12.94,
+        "max_drawdown_pct": -13.84,
+        "total_return_pct": 6.99
+      },
+      "buy_hold_metrics": {
+        "sharpe_ratio": -0.476,
+        "cagr": -16.26,
+        "max_drawdown_pct": -26.66,
+        "total_return_pct": -9.39
+      },
+      "avg_exposure": 0.5357142857142857,
+      "num_trades": 50,
+      "status": "ok"
+    },
+    {
+      "exchange": "BRVM",
+      "ticker": "SNTS",
+      "n_train": 560,
+      "n_test": 140,
+      "meta_weights": {
+        "gradient_boost": 8.526039373664286,
+        "lstm": 0.015630538052253767,
+        "transformer": 0.0059310000008555835,
+        "stat_arb": 0.03653698287301772
+      },
+      "strategy_metrics": {
+        "sharpe_ratio": 0.411,
+        "cagr": 8.24,
+        "max_drawdown_pct": -10.3,
+        "total_return_pct": 4.5
+      },
+      "buy_hold_metrics": {
+        "sharpe_ratio": 0.807,
+        "cagr": 26.11,
+        "max_drawdown_pct": -24.89,
+        "total_return_pct": 13.76
+      },
+      "avg_exposure": 0.3357142857142857,
+      "num_trades": 40,
+      "status": "ok"
+    },
+    {
+      "exchange": "CSE_MA",
+      "ticker": "IAM",
+      "n_train": 560,
+      "n_test": 140,
+      "meta_weights": {
+        "gradient_boost": 8.580200513522403,
+        "lstm": -0.0018422224992857995,
+        "transformer": -0.021190763426368317,
+        "stat_arb": 0.02636941918439086
+      },
+      "strategy_metrics": {
+        "sharpe_ratio": -0.844,
+        "cagr": -20.45,
+        "max_drawdown_pct": -18.77,
+        "total_return_pct": -11.94
+      },
+      "buy_hold_metrics": {
+        "sharpe_ratio": -0.071,
+        "cagr": -9.58,
+        "max_drawdown_pct": -19.26,
+        "total_return_pct": -5.44
+      },
+      "avg_exposure": 0.5714285714285714,
+      "num_trades": 56,
+      "status": "ok"
+    }
+  ],
+  "daily_target": {
+    "met": false,
+    "checks": {
+      "success_rate": {
+        "value": 1.0,
+        "threshold": 1.0,
+        "passed": true
+      },
+      "avg_sharpe": {
+        "value": -0.0711,
+        "threshold": 0.2,
+        "passed": false
+      },
+      "avg_max_drawdown_pct": {
+        "value": -19.0671,
+        "threshold": -35.0,
+        "passed": true
+      }
+    }
+  },
+  "roadmap_progress": {
+    "total": 38,
+    "done": 15,
+    "pct": 39.5,
+    "next_task": "Extend `config/exchanges.yaml` tickers from a handful of samples to a full listed-universe pull"
+  }
+}
